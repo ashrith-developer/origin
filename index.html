@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DroneCam - Aerial Photography</title>
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+        <h2 class="brand">DroneCam</h2>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="content">
+        
+        <!-- Hero Section - Split Design -->
+        <section class="hero-split" id="home">
+            <div class="left-side">
+                <h1>Professional Drone Camera</h1>
+                <p>Capture breathtaking aerial footage in stunning 4K quality. Perfect for creators, filmmakers, and adventure seekers.</p>
+                <a href="#pricing" class="cta">Order Now</a>
+                <a href="#features" class="cta-ghost">Explore Features</a>
+            </div>
+            <div class="right-side">
+                <!-- REPLACE 'your-drone-image.jpg' with your actual image filename -->
+                <img src="drone.jpg" alt="DroneCam 4K Professional Drone" class="drone-image">
+            </div>
+        </section>
+
+        <!-- Features - Horizontal Cards -->
+        <section class="features-section" id="features">
+            <h2 class="section-title">Product Highlights</h2>
+            
+            <div class="card-horizontal">
+                <div class="card-content">
+                    <h3>4K Ultra HD Camera</h3>
+                    <p>Professional-grade camera captures stunning video at 60fps with advanced image stabilization technology.</p>
+                </div>
+            </div>
+
+            <div class="card-horizontal">
+                <div class="card-content">
+                    <h3>30-Minute Flight Time</h3>
+                    <p>Extended battery life lets you fly longer and capture more footage without interruption.</p>
+                </div>
+            </div>
+
+            <div class="card-horizontal">
+                <div class="card-content">
+                    <h3>5km Range Control</h3>
+                    <p>Advanced transmission system provides stable connection up to 5 kilometers away.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing - Side by Side Layout -->
+        <section class="pricing-section" id="pricing">
+            <h2 class="section-title">Available Packages</h2>
+            
+            <div class="pricing-wrapper">
+                <div class="price-box">
+                    <div class="plan-header">
+                        <h3>Standard Edition</h3>
+                        <p class="amount">$899</p>
+                    </div>
+                    <div class="plan-details">
+                        <p>✓ DroneCam 4K</p>
+                        <p>✓ Standard Controller</p>
+                        <p>✓ 1 Battery Pack</p>
+                        <p>✓ Carrying Bag</p>
+                        <p>✓ 1-Year Warranty</p>
+                    </div>
+                    <a href="#" class="select-btn">Choose Plan</a>
+                </div>
+
+                <div class="price-box featured-plan">
+                    <span class="best-badge">RECOMMENDED</span>
+                    <div class="plan-header">
+                        <h3>Creator Bundle</h3>
+                        <p class="amount">$1,299</p>
+                    </div>
+                    <div class="plan-details">
+                        <p>✓ DroneCam 4K Pro</p>
+                        <p>✓ Pro Controller with Screen</p>
+                        <p>✓ 3 Battery Packs</p>
+                        <p>✓ Premium Hard Case</p>
+                        <p>✓ ND Filter Set</p>
+                        <p>✓ 2-Year Warranty + Insurance</p>
+                    </div>
+                    <a href="#" class="select-btn active">Choose Plan</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer - Minimal Bottom Bar -->
+        <footer class="bottom-bar" id="contact">
+            <div class="footer-grid">
+                <div class="info-block">
+                    <h4>Contact Information</h4>
+                    <p>support@dronecam.tech</p>
+                    <p>+91 9876543210</p>
+                    <pk>kollam,kerala</pk>
+                </div>
+                <div class="info-block">
+                    <h4>Social Media</h4>
+                    <a href="#">Facebook</a> | 
+                    <a href="#">Instagram</a> | 
+                    <a href="#">YouTube</a> | 
+                    <a href="#">Twitter</a>
+                </div>
+            </div>
+            <p class="copy">© 2026 DroneCam Technologies</p>
+        </footer>
+
+    </main>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            background: #f5f5f5;
+        }
+
+        /* Sidebar Navigation - Unique Layout */
+        .sidebar {
+            width: 220px;
+            background: #c2410c;
+            height: 100vh;
+            position: fixed;
+            padding: 2rem 0;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .brand {
+            color: white;
+            padding: 0 1.5rem;
+            margin-bottom: 2rem;
+            font-size: 1.5rem;
+        }
+
+        .sidebar a {
+            color: #fed7aa;
+            text-decoration: none;
+            padding: 0.8rem 1.5rem;
+            transition: all 0.3s;
+        }
+
+        .sidebar a:hover {
+            background: #9a3412;
+            color: white;
+            padding-left: 2rem;
+        }
+
+        /* Main Content - Pushed Right */
+        .content {
+            margin-left: 220px;
+            width: calc(100% - 220px);
+        }
+
+        /* Hero Split Layout - Unique Design */
+        .hero-split {
+            display: flex;
+            min-height: 500px;
+        }
+
+        .left-side {
+            flex: 1;
+            background: white;
+            padding: 4rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .left-side h1 {
+            font-size: 2.8rem;
+            color: #1c1917;
+            margin-bottom: 1.5rem;
+        }
+
+        .left-side p {
+            font-size: 1.1rem;
+            color: #57534e;
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        .cta {
+            background: #c2410c;
+            color: white;
+            padding: 14px 28px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            display: inline-block;
+            margin-right: 1rem;
+            margin-bottom: 1rem;
+            transition: background 0.3s;
+        }
+
+        .cta:hover {
+            background: #9a3412;
+        }
+
+        .cta-ghost {
+            background: white;
+            color: #c2410c;
+            border: 2px solid #c2410c;
+            padding: 14px 28px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            display: inline-block;
+            transition: all 0.3s;
+        }
+
+        .cta-ghost:hover {
+            background: #c2410c;
+            color: white;
+        }
+
+        .right-side {
+            flex: 1;
+            background: linear-gradient(135deg, #ea580c, #c2410c);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+        }
+
+        .drone-image {
+            max-width: 90%;
+            max-height: 90%;
+            object-fit: contain;
+            filter: drop-shadow(0 10px 30px rgba(0,0,0,0.3));
+        }
+
+        /* Horizontal Feature Cards - Different from typical grid */
+        .features-section {
+            padding: 4rem;
+            background: #fafaf9;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            color: #1c1917;
+            margin-bottom: 2.5rem;
+            text-align: center;
+        }
+
+        .card-horizontal {
+            background: white;
+            margin-bottom: 1.5rem;
+            border-left: 5px solid #c2410c;
+            padding: 2rem;
+            transition: all 0.3s;
+        }
+
+        .card-horizontal:hover {
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+            border-left-width: 8px;
+        }
+
+        .card-content h3 {
+            color: #c2410c;
+            margin-bottom: 0.5rem;
+            font-size: 1.4rem;
+        }
+
+        .card-content p {
+            color: #57534e;
+            line-height: 1.6;
+        }
+
+        /* Pricing - Two Column Side by Side */
+        .pricing-section {
+            padding: 4rem;
+            background: white;
+        }
+
+        .pricing-wrapper {
+            display: flex;
+            gap: 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .price-box {
+            flex: 1;
+            background: #fafaf9;
+            border: 2px solid #e7e5e4;
+            border-radius: 8px;
+            padding: 2rem;
+            position: relative;
+            transition: all 0.3s;
+        }
+
+        .price-box:hover {
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .featured-plan {
+            background: #fff7ed;
+            border-color: #c2410c;
+            transform: scale(1.05);
+        }
+
+        .best-badge {
+            position: absolute;
+            top: -15px;
+            right: 20px;
+            background: #c2410c;
+            color: white;
+            padding: 0.4rem 1rem;
+            font-size: 0.8rem;
+            font-weight: bold;
+            border-radius: 15px;
+        }
+
+        .plan-header h3 {
+            font-size: 1.6rem;
+            color: #1c1917;
+            margin-bottom: 0.5rem;
+        }
+
+        .amount {
+            font-size: 2.5rem;
+            color: #c2410c;
+            font-weight: bold;
+            margin-bottom: 1.5rem;
+        }
+
+        .plan-details {
+            margin-bottom: 1.5rem;
+        }
+
+        .plan-details p {
+            padding: 0.6rem 0;
+            color: #57534e;
+            border-bottom: 1px solid #e7e5e4;
+        }
+
+        .select-btn {
+            display: block;
+            text-align: center;
+            background: white;
+            color: #c2410c;
+            border: 2px solid #c2410c;
+            padding: 12px;
+            text-decoration: none;
+            border-radius: 4px;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .select-btn:hover {
+            background: #c2410c;
+            color: white;
+        }
+
+        .select-btn.active {
+            background: #c2410c;
+            color: white;
+        }
+
+        /* Footer - Bottom Bar Style */
+        .bottom-bar {
+            background: #292524;
+            color: #a8a29e;
+            padding: 2.5rem 4rem 1.5rem;
+        }
+
+        .footer-grid {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1.5rem;
+        }
+
+        .info-block h4 {
+            color: #fed7aa;
+            margin-bottom: 0.8rem;
+        }
+
+        .info-block p {
+            margin: 0.3rem 0;
+        }
+
+        .info-block a {
+            color: #fed7aa;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .info-block a:hover {
+            color: white;
+        }
+
+        .copy {
+            text-align: center;
+            border-top: 1px solid #44403c;
+            padding-top: 1rem;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 968px) {
+            .sidebar {
+                width: 100%;
+                height: auto;
+                position: relative;
+                padding: 1rem;
+            }
+
+            .sidebar a {
+                display: inline-block;
+                padding: 0.5rem 1rem;
+            }
+
+            .content {
+                margin-left: 0;
+                width: 100%;
+            }
+
+            .hero-split {
+                flex-direction: column;
+            }
+
+            .pricing-wrapper {
+                flex-direction: column;
+            }
+
+            .featured-plan {
+                transform: scale(1);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .left-side, .features-section, .pricing-section, .bottom-bar {
+                padding: 2rem;
+            }
+
+            .left-side h1 {
+                font-size: 2rem;
+            }
+
+            .footer-grid {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+        }
+    </style>
+</body>
+</html>
